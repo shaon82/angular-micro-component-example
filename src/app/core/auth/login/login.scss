@@ -1,0 +1,37 @@
+.login-container {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #1565c0, #42a5f5);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 24px;
+  border-radius: 14px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.login-btn {
+  margin-top: 18px;
+  height: 44px;
+  font-size: 15px;
+}
+.mat-mdc-form-field
+  .mdc-notched-outline__notch {
+  border-right: none !important;
+}
+
+.mdc-text-field--outlined
+  .mdc-text-field__affix--prefix::after {
+  display: none !important;
+}
+
+/* Optional: tighten icon spacing */
+.mdc-text-field__affix--prefix {
+  margin-right: 8px;
+}

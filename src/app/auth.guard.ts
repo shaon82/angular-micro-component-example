@@ -1,0 +1,20 @@
+// access.guard.ts
+import { Injectable } from '@angular/core';
+import { CanActivate, Router, ActivatedRouteSnapshot, RouterStateSnapshot } from '@angular/router';
+
+@Injectable({
+  providedIn: 'root'
+})
+export class AccessGuard implements CanActivate {
+  constructor(private router: Router) {}
+
+canActivate(): boolean {
+    const token = localStorage.getItem('authToken');
+    if (token) {
+      return true;
+    }
+    this.router.navigate(['/login']);
+    return false;
+  
+  }
+}

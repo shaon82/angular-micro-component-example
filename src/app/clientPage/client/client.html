@@ -1,0 +1,50 @@
+<div class="page-wrapper">
+  <div class="stepper-container">
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+      <button
+        *ngFor="let step of steps; let i = index"
+        (click)="goToStep(i)"
+        [disabled]="disableBooleanList()[i]"
+        [class.active]="currentStep === i"
+        [class.disabled]="disableBooleanList()[i]"
+      >
+        <span>{{ step.label }}</span>
+      </button>
+    </div>
+
+    <div class="content" style="margin: 0%; padding: 1%">
+      <form [formGroup]="frmGroup">
+        <ng-template #stepHost></ng-template>
+
+        <!-- Navigation buttons -->
+        <div class="btn-group">
+          <button
+            *ngIf="currentStep > 0"
+            class="nav-btn prev"
+            (click)="prevStep()"
+          >
+            Previous
+          </button>
+
+          <button
+            *ngIf="currentStep < steps.length - 1"
+            class="nav-btn next"
+            (click)="nextStep()"
+          >
+            Continue
+          </button>
+
+          <button
+            *ngIf="currentStep === steps.length - 1"
+            class="nav-btn finish"
+            (click)="submit()"
+          >
+            Finish
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

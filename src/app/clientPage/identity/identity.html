@@ -1,0 +1,33 @@
+<div class="relative">
+    <!-- <form [formGroup]="frmGroup"> -->
+        <div class="sub-panel my-4">
+            <div class="grid grid-cols-3">
+              <div class="component-section my-1">
+                <input-text-box
+                  [frmGroup]="frmGroup"
+                  [controlName]="'firstName'"
+                  [label]="'First Name'"
+                  [isReadonly]="false"
+                  tooltip=""
+                  tooltipPosition="above"
+                  [tooltipDelay]="300"
+                  tooltipClass="success-tooltip"
+                ></input-text-box>
+              </div>
+
+               <div class="component-section my-1">
+                <input-text-box
+                  [frmGroup]="frmGroup"
+                  [controlName]="'lastName'"
+                  [label]="'Last Name'"
+                  [isReadonly]="false"
+                  tooltip=""
+                  tooltipPosition="above"
+                  [tooltipDelay]="300"
+                  tooltipClass="success-tooltip"
+                ></input-text-box>
+              </div>
+        </div>
+        </div>
+    <!-- </form> -->
+</div>

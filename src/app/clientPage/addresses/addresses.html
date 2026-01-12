@@ -1,0 +1,59 @@
+<div class="relative">
+  <!-- <form [formGroup]="frmGroup"> -->
+    <div class="sub-panel my-4">
+      <div class="grid grid-cols-2 gap-4">
+        <div class="component-section my-1">
+          <input-text-box
+            [frmGroup]="frmGroup"
+            [controlName]="'street'"
+            [label]="'Street Address'"
+            [isReadonly]="false"
+            tooltip=""
+            tooltipPosition="above"
+            [tooltipDelay]="300"
+            tooltipClass="success-tooltip"
+          ></input-text-box>
+        </div>
+
+        <div class="component-section my-1">
+          <input-text-box
+            [frmGroup]="frmGroup"
+            [controlName]="'city'"
+            [label]="'City'"
+            [isReadonly]="false"
+            tooltip=""
+            tooltipPosition="above"
+            [tooltipDelay]="300"
+            tooltipClass="success-tooltip"
+          ></input-text-box>
+        </div>
+
+        <div class="component-section my-1">
+          <input-text-box
+            [frmGroup]="frmGroup"
+            [controlName]="'state'"
+            [label]="'State'"
+            [isReadonly]="false"
+            tooltip=""
+            tooltipPosition="above"
+            [tooltipDelay]="300"
+            tooltipClass="success-tooltip"
+          ></input-text-box>
+        </div>
+
+        <div class="component-section my-1">
+          <input-text-box
+            [frmGroup]="frmGroup"
+            [controlName]="'zipCode'"
+            [label]="'Zip Code'"
+            [isReadonly]="false"
+            tooltip=""
+            tooltipPosition="above"
+            [tooltipDelay]="300"
+            tooltipClass="success-tooltip"
+          ></input-text-box>
+        </div>
+      </div>
+    </div>
+  <!-- </form> -->
+</div>

@@ -1,0 +1,67 @@
+<div class="login-container">
+  <mat-card class="login-card">
+    <mat-card-header>
+      <mat-card-title>Sign In</mat-card-title>
+      <mat-card-subtitle>Welcome back</mat-card-subtitle>
+    </mat-card-header>
+
+    <mat-card-content>
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <!-- Username -->
+        <mat-form-field class="full-width">
+          <mat-label>Username</mat-label>
+
+          <mat-icon matIconPrefix>person</mat-icon>
+
+          <input matInput formControlName="username" autocomplete="username" />
+
+          @if (loginForm.controls.username.touched &&
+          loginForm.controls.username.invalid) {
+          <mat-error>Username is required</mat-error>
+          }
+        </mat-form-field>
+
+        <!-- Password -->
+        <mat-form-field  class="full-width">
+          <mat-label>Password</mat-label>
+          <mat-icon matIconPrefix>lock</mat-icon>
+
+          <input
+            matInput
+            [type]="hidePassword ? 'password' : 'text'"
+            formControlName="password"
+            autocomplete="current-password"
+          />
+
+          <button
+            mat-icon-button
+            matSuffix
+            type="button"
+            aria-label="Toggle password visibility"
+            (click)="hidePassword = !hidePassword"
+          >
+            <mat-icon>
+              {{ hidePassword ? "visibility_off" : "visibility" }}
+            </mat-icon>
+          </button>
+
+          @if (loginForm.controls.password.touched &&
+          loginForm.controls.password.invalid) {
+          <mat-error>Password is required</mat-error>
+          }
+        </mat-form-field>
+
+        <!-- Submit -->
+        <button
+          mat-raised-button
+          color="primary"
+          class="full-width login-btn"
+          type="submit"
+          [disabled]="loginForm.invalid"
+        >
+          Login
+        </button>
+      </form>
+    </mat-card-content>
+  </mat-card>
+</div>
